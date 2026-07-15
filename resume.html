@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shalom Makena Mwiti — Résumé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#16181d;--muted:#4b515c;--accent:#3d5ccc;--line:#d8dce4}
+  *{box-sizing:border-box}
+  body{margin:0;background:#0d1017;font-family:'Manrope',system-ui,sans-serif;color:var(--ink)}
+  .toolbar{max-width:8.5in;margin:0 auto;padding:18px 8px;display:flex;justify-content:space-between;align-items:center;
+    font:600 13px 'Manrope',sans-serif}
+  .toolbar a{color:#7c9cff;text-decoration:none}
+  .sheet{max-width:8.5in;margin:0 auto 48px;background:#fff;padding:.65in .7in;box-shadow:0 20px 60px rgba(0,0,0,.5);border-radius:6px}
+
+  h1{margin:0;font:700 26px 'Space Grotesk',sans-serif;letter-spacing:.01em}
+  .contact-line{margin:6px 0 0;font:500 10.5px 'Manrope',sans-serif;color:var(--muted)}
+  .contact-line a{color:var(--accent);text-decoration:none}
+  .summary{margin:12px 0 0;font:400 11px/1.55 'Manrope',sans-serif;color:var(--muted)}
+
+  h2{margin:20px 0 4px;font:700 12.5px 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);border-bottom:1.5px solid var(--line);padding-bottom:4px}
+  .entry{margin-top:11px}
+  .entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .entry-head .role{font:700 12px 'Manrope',sans-serif}
+  .entry-head .date{font:600 10.5px 'Manrope',sans-serif;color:var(--muted);white-space:nowrap}
+  .entry .org{font:600 10.5px 'Manrope',sans-serif;color:var(--muted);margin-top:1px}
+  .entry .stack{font:600 10px 'Manrope',sans-serif;color:var(--accent);margin-top:1px}
+  ul{margin:5px 0 0;padding-left:16px}
+  li{font:400 10.5px/1.5 'Manrope',sans-serif;margin-top:3px}
+  li::marker{color:var(--accent)}
+
+  .skills p{margin:6px 0 0;font:400 10.5px/1.5 'Manrope',sans-serif}
+  .skills strong{font-weight:700}
+
+  @media print{
+    body{background:#fff}
+    .toolbar{display:none}
+    .sheet{max-width:none;margin:0;padding:0;box-shadow:none;border-radius:0}
+    @page{size:letter;margin:.55in .6in}
+    h2{break-after:avoid}
+    .entry{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <a href="index.html">← Back to site</a>
+  <a href="#" onclick="window.print();return false">Print / Save as PDF</a>
+</div>
+
+<div class="sheet">
+  <h1>SHALOM MAKENA MWITI</h1>
+  <p class="contact-line">
+    San Francisco Bay Area &nbsp;|&nbsp; (415) 309-4748 &nbsp;|&nbsp;
+    <a href="mailto:shalommakena11@gmail.com">shalommakena11@gmail.com</a> &nbsp;|&nbsp;
+    <a href="https://github.com/Shalom-cmd">github.com/Shalom-cmd</a> &nbsp;|&nbsp;
+    <a href="https://www.linkedin.com/in/shalommwiti">linkedin.com/in/shalommwiti</a>
+  </p>
+  <p class="summary">Engineer focused on taking AI systems from prototype to production — LLM/RAG pipelines, generative media workflows, ML systems, and document AI. Comfortable owning the full path: architecture, integration, deployment, documentation, and iterating directly with end users.</p>
+
+  <h2>Experience</h2>
+
+  <div class="entry">
+    <div class="entry-head"><span class="role">AI Video Pipeline Engineer (Python &amp; GenAI)</span><span class="date">Nov 2025 – Present</span></div>
+    <div class="org">Ninth Month Consults/Productions — Oakland, CA</div>
+    <ul>
+      <li>Built and maintained a multi-route AI media production pipeline supporting image, video, audio, and sound generation workflows — integrating vision-language models, generative video tools, and audio systems in an active production environment.</li>
+      <li>Built internal tooling for the studio including a FastAPI-based machine configuration service with a React frontend, and led the rebuild of a multi-service AI production desktop application from a single HTML prototype into a structured Tauri + React + TypeScript codebase.</li>
+      <li>Authored SOPs and onboarding documentation enabling non-technical staff to operate AI-assisted tools independently, with a focus on repeatable and auditable workflows.</li>
+      <li>Diagnosed and resolved production issues across backend and frontend systems — identifying root causes, implementing fixes, and documenting solutions for future reference.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="role">Workflow Automation Engineer (Contract)</span><span class="date">Oct 2025 – Present</span></div>
+    <div class="org">Occidental Power — Remote</div>
+    <ul>
+      <li>Built end-to-end workflow automation integrating QuickBooks, Excel Power Query, and SharePoint Lists — configuring multi-system data pipelines, implementing validation rules, and designing interfaces that non-technical staff could maintain independently.</li>
+      <li>Prototyped Power Automate flows for notifications, task assignment, data validation, and cross-department synchronization — translating operational requirements into configured system workflows across multiple teams and stakeholders.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="role">Machine Learning Research Intern</span><span class="date">May 2024 – Aug 2024</span></div>
+    <div class="org">MESA Engineering Program, CSU Chico — Chico, CA</div>
+    <ul>
+      <li>Processed 4,000+ hours of rainforest acoustic data to classify elephant vocalizations, in collaboration with Cornell University's Elephant Listening Project — building Python pipelines for cleaning, segmentation, and annotation from ingestion to analysis.</li>
+      <li>Trained and evaluated CNN and RNN-LSTM models (TensorFlow/Keras) on NVIDIA A100 GPUs on the Expanse supercomputing cluster, using ROC, precision, and recall metrics to identify optimization opportunities.</li>
+      <li>Containerized the full pipeline with Docker and implemented GitHub version control for reproducibility across collaborators.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="role">Admin &amp; Website Intern</span><span class="date">Jan 2022 – May 2025</span></div>
+    <div class="org">Basic Needs Project, CSU Chico — Chico, CA</div>
+    <ul>
+      <li>Provided Tier 1–2 IT support for 7,000+ students and staff, resolving hardware, software, and account issues within departmental SLAs.</li>
+      <li>Maintained and updated a department website (Cascade CMS, JavaScript, HTML, CSS) and managed Microsoft 365 communication systems.</li>
+      <li>Trained new assistants, documented SOPs, managed confidential payroll, and coordinated onboarding/offboarding of staff accounts across multiple systems.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <div class="entry-head"><span class="role">Algorithmic Trading System</span><span class="date">Jan 2026 – Present</span></div>
+    <div class="stack">Python · XGBoost · Flask · Cloud VPS</div>
+    <ul>
+      <li>Built and deployed a dual-model ML system (Champion/Challenger architecture) running live 24/5 on a cloud VPS with automated trade execution via broker REST API, achieving a 68.3% out-of-sample win rate and 4.24 profit factor on holdout data.</li>
+      <li>Engineered 109 features across 4 timeframes with Gaussian HMM regime detection and walk-forward cross-validation; built real-time Flask monitoring dashboards with live P&amp;L, equity curves, and automated Telegram alerting.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="role">Clinical PHI De-Identification System (ClearPHI)</span><span class="date">Mar 2026 – Present</span></div>
+    <div class="stack">Python · Microsoft Presidio · Flask · Gunicorn · PyMuPDF · Tesseract OCR</div>
+    <ul>
+      <li>Built a fully local document redaction system that detects and removes sensitive identifiers from DOCX and PDF files — preserving all original formatting with zero data leaving the local machine.</li>
+      <li>Engineered a custom detection engine on top of Microsoft Presidio with 11 custom recognizers and false-positive filters, catching names across 8+ real-world formats and ID numbers across 6+ label styles.</li>
+      <li>Deployed as a production service (auto-start, full-disk encryption, session-based auth, localhost-only binding, per-document audit logs) — iterating requirements directly with the end user.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="role">RAG Doc Assistant</span><span class="date">Nov 2025 – Present</span></div>
+    <div class="stack">Python · Claude API · Voyage AI · ChromaDB · FastAPI · BM25 + RRF</div>
+    <ul>
+      <li>Built a Retrieval-Augmented Generation pipeline over internal documentation using the Claude API, Voyage AI embeddings, and ChromaDB — hybrid BM25 + dense retrieval with streaming, grounded answers and source citations.</li>
+      <li>Designed a FastAPI REST/SSE service with endpoints for streaming chat, hot-reload reindexing, session management, and a keyword-precision evaluation harness.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="role">Elimu LMS — Capstone Project (Lead Engineer &amp; Architect)</span><span class="date">Jan 2025 – Present</span></div>
+    <div class="stack">Flutter · Firebase · Hive · GitHub Actions</div>
+    <ul>
+      <li>Designed an offline-first learning management system for low-connectivity environments — building resilient systems with a user-first, accessibility-driven approach.</li>
+      <li>Built authentication, CI/CD pipelines, and API integrations; delivered training documentation and deployment workflows for maintainability and user adoption.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="role">National Cyber League — CTF Competitor</span><span class="date">Spring 2025</span></div>
+    <ul>
+      <li>Ranked 90th percentile nationally (8,500+ competitors) in challenges covering cryptography, forensics, and network analysis.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="entry-head"><span class="role">B.S. Computer Information Systems — California State University, Chico</span><span class="date">Aug 2025</span></div>
+    <div class="org">Minors: Computer Science, Business Administration &nbsp;|&nbsp; Cum Laude &nbsp;|&nbsp; Society of Women Engineers, MESA Engineering Program, NSLS</div>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><strong>AI &amp; Machine Learning:</strong> PyTorch, TensorFlow, Keras, XGBoost, RAG pipelines, prompt engineering, model evaluation (ROC, precision/recall), VLMs (BLIP, CLIP, LLaVA)</p>
+    <p><strong>Programming &amp; Scripting:</strong> Python, JavaScript, Bash, HTML/CSS, C++, SQL, Dart</p>
+    <p><strong>Systems &amp; Backend:</strong> Flask, FastAPI, Docker, Firebase, AWS, GCP, Git, GitHub Actions (CI/CD)</p>
+    <p><strong>Workflow &amp; Integration:</strong> Power Automate, SharePoint, Excel Power Query, QuickBooks integration</p>
+    <p><strong>Data &amp; Compliance:</strong> Audit logging, application testing &amp; validation, SOP writing, technical documentation</p>
+  </div>
+</div>
+
+</body>
+</html>

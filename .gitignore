@@ -1,0 +1,11 @@
+# Resume source files contain personal info (phone, address) — keep them out of the repo.
+# Only the general PDF linked from the site is published.
+*.pdf
+*.docx
+!Shalom_Mwiti_Resume_General.pdf
+
+# Design exploration doc (not part of the site)
+Portfolio Directions.dc.html
+
+# Local tooling
+.claude/
